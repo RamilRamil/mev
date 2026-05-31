@@ -1,3 +1,21 @@
+# Rust build artifacts
 /target/
+
+# Runtime config (contains RPC keys) — use config.example.toml as template
 config.toml
+
+# Scanner state & database (runtime data, not source)
 scanner_state.toml
+*.db
+
+# Environment files
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
