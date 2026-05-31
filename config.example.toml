@@ -1,0 +1,19 @@
+# Copy to config.toml and set rpc_url + proxies.
+
+rpc_url = "https://eth.llamarpc.com"
+
+# How often to poll eth_blockNumber (seconds).
+poll_interval_secs = 12
+
+[ingestion]
+# Persisted between runs (gitignored by default).
+state_path = "scanner_state.toml"
+# Max blocks per eth_getLogs request (provider limits vary).
+max_block_range = 2000
+# Optional: if state file is missing, start log scan from this block (hex or decimal).
+# If omitted, no backfill: next_log_block becomes head+1.
+# from_block = "0x0"
+
+[[proxies]]
+address = "0x0000000000000000000000000000000000000000"
+label = "replace with your proxy"
